@@ -23,7 +23,7 @@ A simple Student Management System built with Python that allows users to regist
 
 Clone the repository
 
-git clone https://github.com/Gbolahan15/student-management-system.git
+git clone https://github.com/Gbolahan15/student-management-system-cli.git
 
 Navigate into the project
 
